@@ -30,7 +30,7 @@ namespace SmileDesk.Forms
                 else
                 {
                     btnNavAppointments.SuperSelected = true;
-                    ShowPage(new PlaceholderControl("Appointments"));
+                    ShowPage(new AppointmentsControl());
                 }
             }
             catch (Exception ex)
@@ -122,7 +122,7 @@ namespace SmileDesk.Forms
         {
             try
             {
-                ShowPage(new PlaceholderControl("Appointments"));
+                ShowPage(new AppointmentsControl());
             }
             catch (Exception ex)
             {
