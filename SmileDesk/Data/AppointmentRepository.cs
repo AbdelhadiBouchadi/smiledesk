@@ -76,6 +76,28 @@ namespace SmileDesk.Data
             }
         }
 
+        public DataTable GetSummary(int id)
+        {
+            using (var connection = new SQLiteConnection(connectionString))
+            {
+                connection.Open();
+                string query = "SELECT p.FullName AS PatientName, t.Name AS TreatmentName, a.StartsAt, a.Price FROM Appointments a " +
+                               "JOIN Patients p ON p.Id = a.PatientId " +
+                               "JOIN Treatments t ON t.Id = a.TreatmentId " +
+                               "WHERE a.Id = @id";
+                using (var command = new SQLiteCommand(query, connection))
+                {
+                    command.Parameters.AddWithValue("@id", id);
+                    using (var adapter = new SQLiteDataAdapter(command))
+                    {
+                        DataTable dataTable = new DataTable();
+                        adapter.Fill(dataTable);
+                        return dataTable;
+                    }
+                }
+            }
+        }
+
         // two ranges overlap when each one starts before the other ends; cancelled visits free their slot
         // strftime, not datetime(): datetime() adds ":ss" and the text comparison with @newStart would break
         public bool HasOverlap(DateTime start, DateTime end, int excludeId)

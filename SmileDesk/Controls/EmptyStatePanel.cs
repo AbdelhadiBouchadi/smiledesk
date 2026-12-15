@@ -20,6 +20,7 @@ namespace SmileDesk.Controls
             lblEmptyTitle.Text = title;
             lblEmptyText.Text = text;
             btnEmptyAction.ButtonText = buttonText;
+            btnEmptyAction.Visible = buttonText != "";
             if (primary)
             {
                 Theme.StylePrimary(btnEmptyAction);
