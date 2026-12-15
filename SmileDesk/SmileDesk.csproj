@@ -56,6 +56,15 @@
     <EmbeddedResource Include="Controls\AppointmentsControl.resx">
       <DependentUpon>AppointmentsControl.cs</DependentUpon>
     </EmbeddedResource>
+    <Compile Include="Controls\DashboardControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\DashboardControl.Designer.cs">
+      <DependentUpon>DashboardControl.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Controls\DashboardControl.resx">
+      <DependentUpon>DashboardControl.cs</DependentUpon>
+    </EmbeddedResource>
     <Compile Include="Controls\EmptyStatePanel.cs">
       <SubType>UserControl</SubType>
     </Compile>
@@ -91,6 +100,15 @@
     </Compile>
     <EmbeddedResource Include="Controls\PlaceholderControl.resx">
       <DependentUpon>PlaceholderControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Include="Controls\StatCard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\StatCard.Designer.cs">
+      <DependentUpon>StatCard.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Controls\StatCard.resx">
+      <DependentUpon>StatCard.cs</DependentUpon>
     </EmbeddedResource>
     <Compile Include="Controls\TreatmentsControl.cs">
       <SubType>UserControl</SubType>
@@ -133,6 +151,15 @@
     </Compile>
     <EmbeddedResource Include="Forms\ConfirmForm.resx">
       <DependentUpon>ConfirmForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Include="Forms\ExportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\ExportForm.Designer.cs">
+      <DependentUpon>ExportForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Forms\ExportForm.resx">
+      <DependentUpon>ExportForm.cs</DependentUpon>
     </EmbeddedResource>
     <Compile Include="Forms\LoginForm.cs">
       <SubType>Form</SubType>

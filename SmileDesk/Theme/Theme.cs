@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Drawing;
+using System.Drawing.Drawing2D;
 using System.Globalization;
 using System.Windows.Forms;
 using ReaLTaiizor.Controls;
@@ -255,6 +256,27 @@ namespace SmileDesk
             g.DefaultCellStyle.SelectionForeColor = Foreground;
             g.DefaultCellStyle.Padding = new Padding(8, 0, 0, 0);
             g.AlternatingRowsDefaultCellStyle.BackColor = Subtle;
+        }
+
+        // a Panel can't round its own corners, so cards draw an 8 px rounded border in Paint
+        public static void DrawCardBorder(Graphics graphics, int width, int height)
+        {
+            int diameter = 16;
+            int right = width - 1 - diameter;
+            int bottom = height - 1 - diameter;
+            using (GraphicsPath path = new GraphicsPath())
+            {
+                path.AddArc(0, 0, diameter, diameter, 180, 90);
+                path.AddArc(right, 0, diameter, diameter, 270, 90);
+                path.AddArc(right, bottom, diameter, diameter, 0, 90);
+                path.AddArc(0, bottom, diameter, diameter, 90, 90);
+                path.CloseFigure();
+                using (Pen pen = new Pen(Border, 1))
+                {
+                    graphics.SmoothingMode = SmoothingMode.AntiAlias;
+                    graphics.DrawPath(pen, path);
+                }
+            }
         }
 
         // whole amounts without decimals ("₺4,250"), others with two ("₺1,250.50")

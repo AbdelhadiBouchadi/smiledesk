@@ -41,6 +41,23 @@ namespace SmileDesk.Data
             }
         }
 
+        public int CountOnDay(DateTime day, string status)
+        {
+            using (var connection = new SQLiteConnection(connectionString))
+            {
+                connection.Open();
+                string query = "SELECT COUNT(*) FROM Appointments " +
+                               "WHERE StartsAt >= @dayStart AND StartsAt < @nextDayStart AND Status = @status";
+                using (var command = new SQLiteCommand(query, connection))
+                {
+                    command.Parameters.AddWithValue("@dayStart", day.ToString("yyyy-MM-dd 00:00"));
+                    command.Parameters.AddWithValue("@nextDayStart", day.AddDays(1).ToString("yyyy-MM-dd 00:00"));
+                    command.Parameters.AddWithValue("@status", status);
+                    return Convert.ToInt32(command.ExecuteScalar());
+                }
+            }
+        }
+
         public Appointment GetById(int id)
         {
             using (var connection = new SQLiteConnection(connectionString))
