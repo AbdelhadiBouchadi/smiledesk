@@ -144,6 +144,33 @@ namespace SmileDesk.Data
             }
         }
 
+        public int Count()
+        {
+            using (var connection = new SQLiteConnection(connectionString))
+            {
+                connection.Open();
+                string query = "SELECT COUNT(*) FROM Patients";
+                using (var command = new SQLiteCommand(query, connection))
+                {
+                    return Convert.ToInt32(command.ExecuteScalar());
+                }
+            }
+        }
+
+        public int CountAddedSince(DateTime date)
+        {
+            using (var connection = new SQLiteConnection(connectionString))
+            {
+                connection.Open();
+                string query = "SELECT COUNT(*) FROM Patients WHERE CreatedAt >= @date";
+                using (var command = new SQLiteCommand(query, connection))
+                {
+                    command.Parameters.AddWithValue("@date", date.ToString("yyyy-MM-dd 00:00"));
+                    return Convert.ToInt32(command.ExecuteScalar());
+                }
+            }
+        }
+
         // a patient with appointments is never deleted, their visits and payments point at them
         public bool HasAppointments(int patientId)
         {

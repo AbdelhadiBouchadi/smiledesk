@@ -25,7 +25,7 @@ namespace SmileDesk.Forms
                 if (Session.CurrentUser.IsAdmin)
                 {
                     btnNavDashboard.SuperSelected = true;
-                    ShowPage(new PlaceholderControl("Dashboard"));
+                    ShowPage(new DashboardControl());
                 }
                 else
                 {
@@ -98,7 +98,7 @@ namespace SmileDesk.Forms
         {
             try
             {
-                ShowPage(new PlaceholderControl("Dashboard"));
+                ShowPage(new DashboardControl());
             }
             catch (Exception ex)
             {
@@ -185,6 +185,21 @@ namespace SmileDesk.Forms
             {
                 LoggedOut = false;
                 Close();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message, "SmileDesk", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
+
+        private void mnuExportPayments_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                using (ExportForm form = new ExportForm())
+                {
+                    form.ShowDialog(this);
+                }
             }
             catch (Exception ex)
             {

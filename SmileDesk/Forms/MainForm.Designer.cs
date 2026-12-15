@@ -117,10 +117,10 @@
             // 
             // mnuExportPayments
             // 
-            this.mnuExportPayments.Enabled = false;
             this.mnuExportPayments.Name = "mnuExportPayments";
             this.mnuExportPayments.Size = new System.Drawing.Size(180, 22);
             this.mnuExportPayments.Text = "Export payments…";
+            this.mnuExportPayments.Click += new System.EventHandler(this.mnuExportPayments_Click);
             // 
             // mnuHelp
             // 
