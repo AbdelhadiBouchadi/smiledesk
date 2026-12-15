@@ -92,15 +92,6 @@
     <EmbeddedResource Include="Controls\PaymentsControl.resx">
       <DependentUpon>PaymentsControl.cs</DependentUpon>
     </EmbeddedResource>
-    <Compile Include="Controls\PlaceholderControl.cs">
-      <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="Controls\PlaceholderControl.Designer.cs">
-      <DependentUpon>PlaceholderControl.cs</DependentUpon>
-    </Compile>
-    <EmbeddedResource Include="Controls\PlaceholderControl.resx">
-      <DependentUpon>PlaceholderControl.cs</DependentUpon>
-    </EmbeddedResource>
     <Compile Include="Controls\StatCard.cs">
       <SubType>UserControl</SubType>
     </Compile>

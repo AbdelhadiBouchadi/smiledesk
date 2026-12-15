@@ -116,7 +116,14 @@ namespace SmileDesk.Controls
 
         private void pnlEmpty_ActionClicked(object sender, EventArgs e)
         {
-            txtSearch.Text = "";
+            try
+            {
+                txtSearch.Text = "";
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message, "SmileDesk", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
         }
 
         private void btnAdd_Click(object sender, EventArgs e)
