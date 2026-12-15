@@ -146,7 +146,7 @@ namespace SmileDesk.Forms
         {
             try
             {
-                ShowPage(new PlaceholderControl("Treatments"));
+                ShowPage(new TreatmentsControl());
             }
             catch (Exception ex)
             {
