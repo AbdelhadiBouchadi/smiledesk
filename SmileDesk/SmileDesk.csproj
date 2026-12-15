@@ -47,6 +47,15 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Controls\AppointmentsControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\AppointmentsControl.Designer.cs">
+      <DependentUpon>AppointmentsControl.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Controls\AppointmentsControl.resx">
+      <DependentUpon>AppointmentsControl.cs</DependentUpon>
+    </EmbeddedResource>
     <Compile Include="Controls\EmptyStatePanel.cs">
       <SubType>UserControl</SubType>
     </Compile>
@@ -92,10 +101,20 @@
     <EmbeddedResource Include="Controls\UsersControl.resx">
       <DependentUpon>UsersControl.cs</DependentUpon>
     </EmbeddedResource>
+    <Compile Include="Data\AppointmentRepository.cs" />
     <Compile Include="Data\Database.cs" />
     <Compile Include="Data\PatientRepository.cs" />
     <Compile Include="Data\TreatmentRepository.cs" />
     <Compile Include="Data\UserRepository.cs" />
+    <Compile Include="Forms\AppointmentForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AppointmentForm.Designer.cs">
+      <DependentUpon>AppointmentForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Forms\AppointmentForm.resx">
+      <DependentUpon>AppointmentForm.cs</DependentUpon>
+    </EmbeddedResource>
     <Compile Include="Forms\ConfirmForm.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -150,6 +169,7 @@
     <EmbeddedResource Include="Forms\UserForm.resx">
       <DependentUpon>UserForm.cs</DependentUpon>
     </EmbeddedResource>
+    <Compile Include="Models\Appointment.cs" />
     <Compile Include="Models\Patient.cs" />
     <Compile Include="Models\Session.cs" />
     <Compile Include="Models\Treatment.cs" />
@@ -182,6 +202,7 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\logo40.png" />
+    <None Include="Resources\icons\empty_appointments.png" />
     <None Include="Resources\icons\empty_patients.png" />
     <None Include="Resources\icons\empty_search.png" />
     <None Include="Resources\icons\empty_treatments.png" />

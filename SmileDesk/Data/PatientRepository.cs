@@ -32,6 +32,24 @@ namespace SmileDesk.Data
             }
         }
 
+        public DataTable GetNames()
+        {
+            using (var connection = new SQLiteConnection(connectionString))
+            {
+                connection.Open();
+                string query = "SELECT Id, FullName FROM Patients ORDER BY FullName";
+                using (var command = new SQLiteCommand(query, connection))
+                {
+                    using (var adapter = new SQLiteDataAdapter(command))
+                    {
+                        DataTable dataTable = new DataTable();
+                        adapter.Fill(dataTable);
+                        return dataTable;
+                    }
+                }
+            }
+        }
+
         public Patient GetById(int id)
         {
             using (var connection = new SQLiteConnection(connectionString))
