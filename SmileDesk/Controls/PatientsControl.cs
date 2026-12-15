@@ -80,7 +80,7 @@ namespace SmileDesk.Controls
             return Convert.ToInt32(dgvPatients.SelectedRows[0].Cells["colId"].Value);
         }
 
-        // the database keeps raw values (digits, yyyy-MM-dd, 0/1); this turns them into what the board shows
+        // the database keeps raw values (digits, yyyy-MM-dd, 0/1), so they are formatted only for display
         private void dgvPatients_CellFormatting(object sender, DataGridViewCellFormattingEventArgs e)
         {
             if (e.Value == null || e.Value == DBNull.Value)

@@ -361,7 +361,6 @@ namespace SmileDesk.Data
                 DateTime startsAt = ParseDateTime(row["StartsAt"].ToString());
                 decimal price = Convert.ToDecimal(row["Price"]);
                 DateTime paidAt = startsAt.AddHours(1);
-                // every third payment in cash, the rest by card
                 string method = i % 3 == 0 ? "Cash" : "Card";
 
                 bool unpaid = i >= firstUnpaid && startsAt.Date < today;
