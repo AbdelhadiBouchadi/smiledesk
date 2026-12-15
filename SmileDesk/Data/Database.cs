@@ -61,7 +61,7 @@ namespace SmileDesk.Data
 
         public static void Initialize()
         {
-            using (var connection = new SQLiteConnection(ConinectionString))
+            using (var connection = new SQLiteConnection(ConnectionString))
             {
                 connection.Open();
 

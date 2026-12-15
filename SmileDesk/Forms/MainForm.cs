@@ -110,7 +110,7 @@ namespace SmileDesk.Forms
         {
             try
             {
-                ShowPage(new PlaceholderControl("Patients"));
+                ShowPage(new PatientsControl());
             }
             catch (Exception ex)
             {

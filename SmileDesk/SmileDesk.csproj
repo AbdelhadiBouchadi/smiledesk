@@ -56,6 +56,15 @@
     <EmbeddedResource Include="Controls\EmptyStatePanel.resx">
       <DependentUpon>EmptyStatePanel.cs</DependentUpon>
     </EmbeddedResource>
+    <Compile Include="Controls\PatientsControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\PatientsControl.Designer.cs">
+      <DependentUpon>PatientsControl.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Controls\PatientsControl.resx">
+      <DependentUpon>PatientsControl.cs</DependentUpon>
+    </EmbeddedResource>
     <Compile Include="Controls\PlaceholderControl.cs">
       <SubType>UserControl</SubType>
     </Compile>
@@ -75,6 +84,7 @@
       <DependentUpon>UsersControl.cs</DependentUpon>
     </EmbeddedResource>
     <Compile Include="Data\Database.cs" />
+    <Compile Include="Data\PatientRepository.cs" />
     <Compile Include="Data\UserRepository.cs" />
     <Compile Include="Forms\ConfirmForm.cs">
       <SubType>Form</SubType>
@@ -103,6 +113,15 @@
     <EmbeddedResource Include="Forms\MainForm.resx">
       <DependentUpon>MainForm.cs</DependentUpon>
     </EmbeddedResource>
+    <Compile Include="Forms\PatientForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\PatientForm.Designer.cs">
+      <DependentUpon>PatientForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Forms\PatientForm.resx">
+      <DependentUpon>PatientForm.cs</DependentUpon>
+    </EmbeddedResource>
     <Compile Include="Forms\UserForm.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -112,6 +131,7 @@
     <EmbeddedResource Include="Forms\UserForm.resx">
       <DependentUpon>UserForm.cs</DependentUpon>
     </EmbeddedResource>
+    <Compile Include="Models\Patient.cs" />
     <Compile Include="Models\Session.cs" />
     <Compile Include="Models\User.cs" />
     <Compile Include="Program.cs" />
