@@ -32,12 +32,12 @@
             this.lblInitials = new System.Windows.Forms.Label();
             this.lblUserName = new System.Windows.Forms.Label();
             this.lblUserRole = new System.Windows.Forms.Label();
-            this.btnNavDashboard = new ReaLTaiizor.Controls.ParrotSuperButton();
-            this.btnNavPatients = new ReaLTaiizor.Controls.ParrotSuperButton();
-            this.btnNavAppointments = new ReaLTaiizor.Controls.ParrotSuperButton();
-            this.btnNavPayments = new ReaLTaiizor.Controls.ParrotSuperButton();
-            this.btnNavTreatments = new ReaLTaiizor.Controls.ParrotSuperButton();
-            this.btnNavUsers = new ReaLTaiizor.Controls.ParrotSuperButton();
+            this.btnNavDashboard = new SmileDesk.Controls.NavButton();
+            this.btnNavPatients = new SmileDesk.Controls.NavButton();
+            this.btnNavAppointments = new SmileDesk.Controls.NavButton();
+            this.btnNavPayments = new SmileDesk.Controls.NavButton();
+            this.btnNavTreatments = new SmileDesk.Controls.NavButton();
+            this.btnNavUsers = new SmileDesk.Controls.NavButton();
             this.lblAdminGroup = new System.Windows.Forms.Label();
             this.pnlContent = new System.Windows.Forms.Panel();
             this.menuStrip.SuspendLayout();
@@ -176,139 +176,73 @@
             // btnNavDashboard
             // 
             this.btnNavDashboard.BackColor = System.Drawing.Color.FromArgb(250, 250, 250);
-            this.btnNavDashboard.BackgroundColor = System.Drawing.Color.FromArgb(250, 250, 250);
-            this.btnNavDashboard.ButtonImage = global::SmileDesk.Properties.Resources.nav_dashboard;
-            this.btnNavDashboard.ButtonStyle = ReaLTaiizor.Controls.ParrotSuperButton.Style.RoundedEdges;
-            this.btnNavDashboard.ButtonText = "Dashboard";
-            this.btnNavDashboard.CornerRadius = 12;
-            this.btnNavDashboard.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnNavDashboard.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.btnNavDashboard.Horizontal_Alignment = System.Drawing.StringAlignment.Near;
-            this.btnNavDashboard.HoverBackgroundColor = System.Drawing.Color.FromArgb(244, 244, 245);
-            this.btnNavDashboard.HoverTextColor = System.Drawing.Color.FromArgb(24, 24, 27);
-            this.btnNavDashboard.ImagePosition = ReaLTaiizor.Controls.ParrotSuperButton.ImgPosition.Left;
+            this.btnNavDashboard.Icon = SmileDesk.IconName.LayoutGrid;
             this.btnNavDashboard.Location = new System.Drawing.Point(8, 12);
             this.btnNavDashboard.Name = "btnNavDashboard";
-            this.btnNavDashboard.SelectedBackColor = System.Drawing.Color.FromArgb(240, 253, 250);
-            this.btnNavDashboard.SelectedTextColor = System.Drawing.Color.FromArgb(15, 118, 110);
             this.btnNavDashboard.Size = new System.Drawing.Size(208, 36);
             this.btnNavDashboard.TabIndex = 1;
-            this.btnNavDashboard.TextColor = System.Drawing.Color.FromArgb(82, 82, 91);
+            this.btnNavDashboard.Text = "Dashboard";
             this.btnNavDashboard.Click += new System.EventHandler(this.btnNavDashboard_Click);
             // 
             // btnNavPatients
             // 
             this.btnNavPatients.BackColor = System.Drawing.Color.FromArgb(250, 250, 250);
-            this.btnNavPatients.BackgroundColor = System.Drawing.Color.FromArgb(250, 250, 250);
-            this.btnNavPatients.ButtonImage = global::SmileDesk.Properties.Resources.nav_patients;
-            this.btnNavPatients.ButtonStyle = ReaLTaiizor.Controls.ParrotSuperButton.Style.RoundedEdges;
-            this.btnNavPatients.ButtonText = "Patients";
-            this.btnNavPatients.CornerRadius = 12;
-            this.btnNavPatients.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnNavPatients.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.btnNavPatients.Horizontal_Alignment = System.Drawing.StringAlignment.Near;
-            this.btnNavPatients.HoverBackgroundColor = System.Drawing.Color.FromArgb(244, 244, 245);
-            this.btnNavPatients.HoverTextColor = System.Drawing.Color.FromArgb(24, 24, 27);
-            this.btnNavPatients.ImagePosition = ReaLTaiizor.Controls.ParrotSuperButton.ImgPosition.Left;
+            this.btnNavPatients.Icon = SmileDesk.IconName.Users;
             this.btnNavPatients.Location = new System.Drawing.Point(8, 50);
             this.btnNavPatients.Name = "btnNavPatients";
-            this.btnNavPatients.SelectedBackColor = System.Drawing.Color.FromArgb(240, 253, 250);
-            this.btnNavPatients.SelectedTextColor = System.Drawing.Color.FromArgb(15, 118, 110);
             this.btnNavPatients.Size = new System.Drawing.Size(208, 36);
             this.btnNavPatients.TabIndex = 2;
-            this.btnNavPatients.TextColor = System.Drawing.Color.FromArgb(82, 82, 91);
+            this.btnNavPatients.Text = "Patients";
             this.btnNavPatients.Click += new System.EventHandler(this.btnNavPatients_Click);
             // 
             // btnNavAppointments
             // 
             this.btnNavAppointments.BackColor = System.Drawing.Color.FromArgb(250, 250, 250);
-            this.btnNavAppointments.BackgroundColor = System.Drawing.Color.FromArgb(250, 250, 250);
-            this.btnNavAppointments.ButtonImage = global::SmileDesk.Properties.Resources.nav_appointments;
-            this.btnNavAppointments.ButtonStyle = ReaLTaiizor.Controls.ParrotSuperButton.Style.RoundedEdges;
-            this.btnNavAppointments.ButtonText = "Appointments";
-            this.btnNavAppointments.CornerRadius = 12;
-            this.btnNavAppointments.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnNavAppointments.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.btnNavAppointments.Horizontal_Alignment = System.Drawing.StringAlignment.Near;
-            this.btnNavAppointments.HoverBackgroundColor = System.Drawing.Color.FromArgb(244, 244, 245);
-            this.btnNavAppointments.HoverTextColor = System.Drawing.Color.FromArgb(24, 24, 27);
-            this.btnNavAppointments.ImagePosition = ReaLTaiizor.Controls.ParrotSuperButton.ImgPosition.Left;
+            this.btnNavAppointments.Icon = SmileDesk.IconName.Calendar;
             this.btnNavAppointments.Location = new System.Drawing.Point(8, 88);
             this.btnNavAppointments.Name = "btnNavAppointments";
-            this.btnNavAppointments.SelectedBackColor = System.Drawing.Color.FromArgb(240, 253, 250);
-            this.btnNavAppointments.SelectedTextColor = System.Drawing.Color.FromArgb(15, 118, 110);
             this.btnNavAppointments.Size = new System.Drawing.Size(208, 36);
             this.btnNavAppointments.TabIndex = 3;
-            this.btnNavAppointments.TextColor = System.Drawing.Color.FromArgb(82, 82, 91);
+            this.btnNavAppointments.Text = "Appointments";
             this.btnNavAppointments.Click += new System.EventHandler(this.btnNavAppointments_Click);
             // 
             // btnNavPayments
             // 
             this.btnNavPayments.BackColor = System.Drawing.Color.FromArgb(250, 250, 250);
-            this.btnNavPayments.BackgroundColor = System.Drawing.Color.FromArgb(250, 250, 250);
-            this.btnNavPayments.ButtonImage = global::SmileDesk.Properties.Resources.nav_payments;
-            this.btnNavPayments.ButtonStyle = ReaLTaiizor.Controls.ParrotSuperButton.Style.RoundedEdges;
-            this.btnNavPayments.ButtonText = "Payments";
-            this.btnNavPayments.CornerRadius = 12;
-            this.btnNavPayments.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnNavPayments.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.btnNavPayments.Horizontal_Alignment = System.Drawing.StringAlignment.Near;
-            this.btnNavPayments.HoverBackgroundColor = System.Drawing.Color.FromArgb(244, 244, 245);
-            this.btnNavPayments.HoverTextColor = System.Drawing.Color.FromArgb(24, 24, 27);
-            this.btnNavPayments.ImagePosition = ReaLTaiizor.Controls.ParrotSuperButton.ImgPosition.Left;
+            this.btnNavPayments.Icon = SmileDesk.IconName.CreditCard;
             this.btnNavPayments.Location = new System.Drawing.Point(8, 126);
             this.btnNavPayments.Name = "btnNavPayments";
-            this.btnNavPayments.SelectedBackColor = System.Drawing.Color.FromArgb(240, 253, 250);
-            this.btnNavPayments.SelectedTextColor = System.Drawing.Color.FromArgb(15, 118, 110);
             this.btnNavPayments.Size = new System.Drawing.Size(208, 36);
             this.btnNavPayments.TabIndex = 4;
-            this.btnNavPayments.TextColor = System.Drawing.Color.FromArgb(82, 82, 91);
+            this.btnNavPayments.Text = "Payments";
             this.btnNavPayments.Click += new System.EventHandler(this.btnNavPayments_Click);
             // 
             // btnNavTreatments
             // 
             this.btnNavTreatments.BackColor = System.Drawing.Color.FromArgb(250, 250, 250);
-            this.btnNavTreatments.BackgroundColor = System.Drawing.Color.FromArgb(250, 250, 250);
-            this.btnNavTreatments.ButtonImage = global::SmileDesk.Properties.Resources.nav_treatments;
-            this.btnNavTreatments.ButtonStyle = ReaLTaiizor.Controls.ParrotSuperButton.Style.RoundedEdges;
-            this.btnNavTreatments.ButtonText = "Treatments";
-            this.btnNavTreatments.CornerRadius = 12;
-            this.btnNavTreatments.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnNavTreatments.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.btnNavTreatments.Horizontal_Alignment = System.Drawing.StringAlignment.Near;
-            this.btnNavTreatments.HoverBackgroundColor = System.Drawing.Color.FromArgb(244, 244, 245);
-            this.btnNavTreatments.HoverTextColor = System.Drawing.Color.FromArgb(24, 24, 27);
-            this.btnNavTreatments.ImagePosition = ReaLTaiizor.Controls.ParrotSuperButton.ImgPosition.Left;
+            this.btnNavTreatments.Icon = SmileDesk.IconName.Tag;
             this.btnNavTreatments.Location = new System.Drawing.Point(8, 202);
             this.btnNavTreatments.Name = "btnNavTreatments";
-            this.btnNavTreatments.SelectedBackColor = System.Drawing.Color.FromArgb(240, 253, 250);
-            this.btnNavTreatments.SelectedTextColor = System.Drawing.Color.FromArgb(15, 118, 110);
             this.btnNavTreatments.Size = new System.Drawing.Size(208, 36);
             this.btnNavTreatments.TabIndex = 5;
-            this.btnNavTreatments.TextColor = System.Drawing.Color.FromArgb(82, 82, 91);
+            this.btnNavTreatments.Text = "Treatments";
             this.btnNavTreatments.Click += new System.EventHandler(this.btnNavTreatments_Click);
             // 
             // btnNavUsers
             // 
             this.btnNavUsers.BackColor = System.Drawing.Color.FromArgb(250, 250, 250);
-            this.btnNavUsers.BackgroundColor = System.Drawing.Color.FromArgb(250, 250, 250);
-            this.btnNavUsers.ButtonImage = global::SmileDesk.Properties.Resources.nav_users;
-            this.btnNavUsers.ButtonStyle = ReaLTaiizor.Controls.ParrotSuperButton.Style.RoundedEdges;
-            this.btnNavUsers.ButtonText = "Users";
-            this.btnNavUsers.CornerRadius = 12;
-            this.btnNavUsers.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnNavUsers.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this.btnNavUsers.Horizontal_Alignment = System.Drawing.StringAlignment.Near;
-            this.btnNavUsers.HoverBackgroundColor = System.Drawing.Color.FromArgb(244, 244, 245);
-            this.btnNavUsers.HoverTextColor = System.Drawing.Color.FromArgb(24, 24, 27);
-            this.btnNavUsers.ImagePosition = ReaLTaiizor.Controls.ParrotSuperButton.ImgPosition.Left;
+            this.btnNavUsers.Icon = SmileDesk.IconName.User;
             this.btnNavUsers.Location = new System.Drawing.Point(8, 240);
             this.btnNavUsers.Name = "btnNavUsers";
-            this.btnNavUsers.SelectedBackColor = System.Drawing.Color.FromArgb(240, 253, 250);
-            this.btnNavUsers.SelectedTextColor = System.Drawing.Color.FromArgb(15, 118, 110);
             this.btnNavUsers.Size = new System.Drawing.Size(208, 36);
             this.btnNavUsers.TabIndex = 6;
-            this.btnNavUsers.TextColor = System.Drawing.Color.FromArgb(82, 82, 91);
+            this.btnNavUsers.Text = "Users";
             this.btnNavUsers.Click += new System.EventHandler(this.btnNavUsers_Click);
             // 
             // lblAdminGroup
@@ -443,12 +377,12 @@
         private System.Windows.Forms.Label lblInitials;
         private System.Windows.Forms.Label lblUserName;
         private System.Windows.Forms.Label lblUserRole;
-        private ReaLTaiizor.Controls.ParrotSuperButton btnNavDashboard;
-        private ReaLTaiizor.Controls.ParrotSuperButton btnNavPatients;
-        private ReaLTaiizor.Controls.ParrotSuperButton btnNavAppointments;
-        private ReaLTaiizor.Controls.ParrotSuperButton btnNavPayments;
-        private ReaLTaiizor.Controls.ParrotSuperButton btnNavTreatments;
-        private ReaLTaiizor.Controls.ParrotSuperButton btnNavUsers;
+        private SmileDesk.Controls.NavButton btnNavDashboard;
+        private SmileDesk.Controls.NavButton btnNavPatients;
+        private SmileDesk.Controls.NavButton btnNavAppointments;
+        private SmileDesk.Controls.NavButton btnNavPayments;
+        private SmileDesk.Controls.NavButton btnNavTreatments;
+        private SmileDesk.Controls.NavButton btnNavUsers;
         private System.Windows.Forms.Label lblAdminGroup;
         private System.Windows.Forms.Panel pnlContent;
     }

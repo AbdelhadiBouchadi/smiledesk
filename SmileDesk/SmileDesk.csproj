@@ -74,6 +74,9 @@
     <EmbeddedResource Include="Controls\EmptyStatePanel.resx">
       <DependentUpon>EmptyStatePanel.cs</DependentUpon>
     </EmbeddedResource>
+    <Compile Include="Controls\NavButton.cs">
+      <SubType>Component</SubType>
+    </Compile>
     <Compile Include="Controls\PatientsControl.cs">
       <SubType>UserControl</SubType>
     </Compile>
@@ -214,6 +217,7 @@
     <Compile Include="Models\User.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Theme\Icons.cs" />
     <Compile Include="Theme\SmileColorTable.cs" />
     <Compile Include="Theme\Theme.cs" />
     <EmbeddedResource Include="Properties\Resources.resx">

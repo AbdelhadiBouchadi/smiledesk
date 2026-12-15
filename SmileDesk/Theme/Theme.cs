@@ -38,10 +38,12 @@ namespace SmileDesk
         public static readonly Font HintFont = new Font("Segoe UI", 8.25F);
         public static readonly Font OverlineFont = new Font("Segoe UI Semibold", 8.25F);
 
-        // the style name goes in Tag so SetEnabled can put the colours back
+        // the style name goes in Tag so SetEnabled can put the colours back;
+        // ButtonImage is cleared because ParrotButton ships with a 72 px sample image
         public static void StylePrimary(ParrotButton b)
         {
             b.Tag = "primary";
+            b.ButtonImage = null;
             b.BackgroundColor = Primary;
             b.HoverBackgroundColor = PrimaryHover;
             b.ClickBackColor = PrimaryPressed;
@@ -53,6 +55,7 @@ namespace SmileDesk
         public static void StyleSecondary(ParrotButton b)
         {
             b.Tag = "secondary";
+            b.ButtonImage = null;
             b.BackgroundColor = Muted;
             b.HoverBackgroundColor = Border;
             b.ClickBackColor = Input;
@@ -64,6 +67,7 @@ namespace SmileDesk
         public static void StyleDelete(ParrotButton b)
         {
             b.Tag = "delete";
+            b.ButtonImage = null;
             b.BackgroundColor = Muted;
             b.HoverBackgroundColor = DestructiveSubtle;
             b.ClickBackColor = DestructiveSubtle;
@@ -75,6 +79,7 @@ namespace SmileDesk
         public static void StyleDanger(ParrotButton b)
         {
             b.Tag = "danger";
+            b.ButtonImage = null;
             b.BackgroundColor = Destructive;
             b.HoverBackgroundColor = DestructiveHover;
             b.ClickBackColor = DestructiveHover;
@@ -277,6 +282,18 @@ namespace SmileDesk
                     graphics.DrawPath(pen, path);
                 }
             }
+        }
+
+        // adds a closed rounded rectangle to a path; used by NavButton and the icons
+        public static void AddRoundedRectangle(GraphicsPath path, RectangleF r, float radius)
+        {
+            float d = radius * 2;
+            path.StartFigure();
+            path.AddArc(r.X, r.Y, d, d, 180, 90);
+            path.AddArc(r.Right - d, r.Y, d, d, 270, 90);
+            path.AddArc(r.Right - d, r.Bottom - d, d, d, 0, 90);
+            path.AddArc(r.X, r.Bottom - d, d, d, 90, 90);
+            path.CloseFigure();
         }
 
         // whole amounts without decimals ("₺4,250"), others with two ("₺1,250.50")
