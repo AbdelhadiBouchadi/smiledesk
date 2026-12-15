@@ -74,6 +74,15 @@
     <EmbeddedResource Include="Controls\PatientsControl.resx">
       <DependentUpon>PatientsControl.cs</DependentUpon>
     </EmbeddedResource>
+    <Compile Include="Controls\PaymentsControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\PaymentsControl.Designer.cs">
+      <DependentUpon>PaymentsControl.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Controls\PaymentsControl.resx">
+      <DependentUpon>PaymentsControl.cs</DependentUpon>
+    </EmbeddedResource>
     <Compile Include="Controls\PlaceholderControl.cs">
       <SubType>UserControl</SubType>
     </Compile>
@@ -104,6 +113,7 @@
     <Compile Include="Data\AppointmentRepository.cs" />
     <Compile Include="Data\Database.cs" />
     <Compile Include="Data\PatientRepository.cs" />
+    <Compile Include="Data\PaymentRepository.cs" />
     <Compile Include="Data\TreatmentRepository.cs" />
     <Compile Include="Data\UserRepository.cs" />
     <Compile Include="Forms\AppointmentForm.cs">
@@ -151,6 +161,15 @@
     <EmbeddedResource Include="Forms\PatientForm.resx">
       <DependentUpon>PatientForm.cs</DependentUpon>
     </EmbeddedResource>
+    <Compile Include="Forms\PaymentForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\PaymentForm.Designer.cs">
+      <DependentUpon>PaymentForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Forms\PaymentForm.resx">
+      <DependentUpon>PaymentForm.cs</DependentUpon>
+    </EmbeddedResource>
     <Compile Include="Forms\TreatmentForm.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -171,6 +190,7 @@
     </EmbeddedResource>
     <Compile Include="Models\Appointment.cs" />
     <Compile Include="Models\Patient.cs" />
+    <Compile Include="Models\Payment.cs" />
     <Compile Include="Models\Session.cs" />
     <Compile Include="Models\Treatment.cs" />
     <Compile Include="Models\User.cs" />
@@ -204,6 +224,7 @@
     <None Include="Resources\logo40.png" />
     <None Include="Resources\icons\empty_appointments.png" />
     <None Include="Resources\icons\empty_patients.png" />
+    <None Include="Resources\icons\empty_payments.png" />
     <None Include="Resources\icons\empty_search.png" />
     <None Include="Resources\icons\empty_treatments.png" />
     <None Include="Resources\icons\nav_appointments.png" />
