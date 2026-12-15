@@ -24,12 +24,12 @@ namespace SmileDesk.Forms
             {
                 if (Session.CurrentUser.IsAdmin)
                 {
-                    btnNavDashboard.SuperSelected = true;
+                    btnNavDashboard.Selected = true;
                     ShowPage(new DashboardControl());
                 }
                 else
                 {
-                    btnNavAppointments.SuperSelected = true;
+                    btnNavAppointments.Selected = true;
                     ShowPage(new AppointmentsControl());
                 }
             }
